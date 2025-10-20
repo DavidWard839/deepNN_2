@@ -1,0 +1,22 @@
+# Ignore data and outputs
+data/
+outputs/
+logs/
+A2_test_data/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.env/
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
